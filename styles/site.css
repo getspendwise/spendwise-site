@@ -633,6 +633,22 @@ body:has(.gallery li:target) {
   color: var(--muted);
 }
 
+.site-footer__badge {
+  display: block;
+  width: fit-content;
+  margin-top: 1rem;
+}
+
+.site-footer__badge + .site-footer__badge {
+  margin-top: 0.75rem;
+}
+
+.site-footer__badge img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 .site-footer__bar {
   display: flex;
   flex-wrap: wrap;
