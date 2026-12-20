@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to reserve a monthly budget for recurring bills</title>
+    <meta
+      name="description"
+      content="Reserve a monthly budget before you spend: list every recurring bill, set each amount, and subtract the reservations to find what is actually free."
+    />
+    <link rel="canonical" href="https://spendwise.download/blog/reserve-monthly-budget" />
+    <link rel="alternate" hreflang="en" href="https://spendwise.download/blog/reserve-monthly-budget" />
+    <link rel="alternate" hreflang="x-default" href="https://spendwise.download/blog/reserve-monthly-budget" />
+    <meta name="theme-color" content="#004AC6" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Spendwise" />
+    <meta property="og:title" content="How to reserve a monthly budget for recurring bills" />
+    <meta
+      property="og:description"
+      content="A monthly budget that ignores known bills is fiction. Reserve each recurring amount first, then spend what is left."
+    />
+    <meta property="og:url" content="https://spendwise.download/blog/reserve-monthly-budget" />
+    <meta property="og:image" content="https://spendwise.download/assets/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Spendwise mark: a white progress ring and tick on a blue gradient field."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/assets/favicon.png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/site.css" />
+    <link rel="stylesheet" href="/styles/legal.css" />
+    <link
+      rel="preload"
+      href="/assets/fonts/inter-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How to reserve a monthly budget for recurring bills",
+        "description": "Reserve a monthly budget before you spend: list every recurring bill, set each amount, and subtract the reservations to find what is actually free.",
+        "url": "https://spendwise.download/blog/reserve-monthly-budget",
+        "datePublished": "2026-11-16",
+        "dateModified": "2026-11-16",
+        "inLanguage": "en",
+        "keywords": "reserve monthly budget, recurring expenses, monthly budget, bill reserve",
+        "author": { "@type": "Person", "name": "Kasim Rangwala" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Spendwise",
+          "url": "https://spendwise.download"
+        },
+        "mainEntityOfPage": "https://spendwise.download/blog/reserve-monthly-budget"
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Spendwise",
+            "item": "https://spendwise.download/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How to reserve a monthly budget",
+            "item": "https://spendwise.download/blog/reserve-monthly-budget"
+          }
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is reserving a monthly budget the same as saving money?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A reservation is a planning number: it says part of this month's budget is already spoken for by a bill you expect. The money has not moved anywhere. A savings transfer moves money between accounts; a reservation only stops the budget from pretending that money is free to spend."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I reserve a monthly budget for a bill that changes every month?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reserve a realistic high estimate, not last month's lowest bill. If the bill lands lower, the difference returns to the free-spending figure once the expense is logged. If it lands higher, the overrun shows immediately instead of arriving as a surprise."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should an annual bill be divided by twelve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A sinking-fund view divides it by twelve, but Spendwise's recurring reservation is tied to the month the bill falls in: the whole annual amount is reserved against that one month. If a large annual bill would break the month, divide by twelve yourself and reserve that smaller amount in a separate category every month, then log the real bill when it arrives."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Spendwise move the reserved money to another account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Spendwise is an offline tracker, not a bank. A recurring category reserves its planned amount against the month's budget, and the app shows the reservation as a segment of the budget bar. Nothing is transferred, and no bank connection is involved."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a group budget show nothing reserved?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reservation is an app-level rule by design: a group budget reports zero reserved because group categories never recur. Keep recurring commitments in the app-level budget, and use a group for shared spending instead."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/">
+          <img src="/assets/logo.svg" alt="" width="32" height="32" />
+          Spendwise
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="/#features">Features</a>
+          <a href="/#gallery">Gallery</a>
+          <a href="/#privacy">Privacy</a>
+          <a href="/support">Support</a>
+          <a href="/privacy">Privacy policy</a>
+          <a href="/terms">Terms</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="doc-hero">
+        <div class="wrap">
+          <p class="eyebrow">Notes</p>
+          <h1>How to reserve a monthly budget for recurring bills</h1>
+          <p class="doc-hero__lede">
+            A budget that counts only what you have already spent is always out of date. The rent
+            is due on the first, the phone bill on the twelfth and the annual insurance in March,
+            yet the app says there is money left. Reserving a monthly budget fixes that: the known
+            bills come out first, and the figure you are allowed to spend is what remains.
+          </p>
+          <p class="doc-hero__meta">
+            <strong>Published:</strong> 16 November 2026 &nbsp;·&nbsp;
+            <strong>Reading time:</strong> about 7 minutes &nbsp;·&nbsp;
+            <strong>App:</strong> Android 10 and above
+          </p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <article class="doc">
+          <h2 id="what-reserving-means">What "reserving" a monthly budget means</h2>
+          <p>
+            To reserve a monthly budget is to mark part of it as already committed before the money
+            is spent. The reservation is not a payment and not a savings transfer. It is an
+            accounting fact placed where you can see it: this much of the month's budget belongs to
+            a bill that has not arrived yet.
+          </p>
+          <p>
+            That distinction matters because most budgeting advice quietly assumes every euro in
+            the budget is available until you spend it. Rent is not. Neither is a council tax
+            instalment, a loan payment, a childcare fee or the annual domain renewal that lands
+            without warning because it was set up eighteen months ago.
+          </p>
+          <p>
+            The arithmetic is simple, and it is the whole method:
+          </p>
+          <p><code>free to spend = monthly budget − spent − reserved</code></p>
+          <p>
+            "Spent" is what has already left. "Reserved" is what known commitments still need. The
+            order is deliberate: reserve first, then judge the number you have left.
+          </p>
+
+          <h2 id="why-it-matters">Why the unreserved number lies</h2>
+          <p>
+            Take a 3,000 monthly budget and a rent payment of 1,200 due on the first. If you look at
+            the budget on the second of the month and see 3,000 available, the number is not wrong
+            in a spreadsheet sense. It is wrong in the only sense that matters: the largest payment
+            of the month is already promised, and you are about to make decisions as if it were not.
+          </p>
+          <p>
+            Reserving turns the same month into 1,800 of genuinely free money before anything else
+            is logged. That is a smaller number, and it is the honest one. A budget that only reacts
+            after a bill is paid spends the first half of the month in a false state and the second
+            half explaining the damage.
+          </p>
+
+          <h2 id="step-one">Step 1: list every commitment, not every purchase</h2>
+          <p>
+            A commitment is anything that will be charged whether or not you feel like it this
+            month. Go through the last three months of statements and collect the repeat charges,
+            then add the ones that repeat less often but still repeat.
+          </p>
+          <ul>
+            <li><strong>Monthly:</strong> rent or mortgage, utilities, phone, internet, insurance premiums paid monthly, loan or card instalments, subscriptions.</li>
+            <li><strong>Weekly:</strong> fuel, a cleaner, a market run, a weekly care cost, a standing top-up.</li>
+            <li><strong>Yearly:</strong> vehicle tax, annual insurance, domain and hosting renewals, memberships, school costs, the December spike you already know about.</li>
+          </ul>
+          <p>
+            Leave out groceries, coffee and one-off purchases. They are spending, and the point of
+            the exercise is to separate the money that is already spoken for from the money you get
+            to choose with. If a "commitment" is genuinely optional and can be cancelled this month,
+            decide now: either it is a bill or it is a choice, and it does not get both labels.
+          </p>
+
+          <h2 id="step-two">Step 2: put a real amount on every commitment</h2>
+          <p>
+            A commitment with no amount reserves nothing. This is the failure mode that makes a
+            reservation system feel broken: the categories are marked as recurring, the month looks
+            fine, and no reservation exists because the amount field was left empty. Give every
+            repeating bill a number, including the ones that vary.
+          </p>
+          <p>
+            For a variable bill, use a realistic high estimate rather than the cheapest month on
+            record. The reservation is a guardrail, so it should be the figure you would be
+            comfortable paying, not the figure you hope for. If the real bill comes in lower, the
+            difference is released once that expense is logged.
+          </p>
+          <p>
+            The same rule applies to an annual bill. Decide whether you are reserving the whole
+            amount in the month it falls or setting aside a twelfth each month; both are valid, but
+            a budget built on one assumption cannot be judged against the other. The
+            <a href="/subscription-cost-calculator">subscription cost calculator</a> is a quick way
+            to see what the annual figures actually add up to before you commit to a monthly
+            number.
+          </p>
+
+          <h2 id="step-three">Step 3: subtract reservations before you decide</h2>
+          <p>
+            Once every commitment carries an amount, the budget has two layers: committed and free.
+            A purchase should be judged against the free layer, never the total. This is the moment
+            the method starts changing behaviour rather than merely describing it.
+          </p>
+          <p>
+            A worked month, before anything has been logged:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Line</th><th>Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monthly budget</td><td>3,000</td></tr>
+                <tr><td>Rent, reserved</td><td>1,200</td></tr>
+                <tr><td>Internet and phone, reserved</td><td>100</td></tr>
+                <tr><td>Subscriptions, reserved</td><td>45</td></tr>
+                <tr><td>Car insurance, annual, reserved this month</td><td>600</td></tr>
+                <tr><td><strong>Free to spend</strong></td><td><strong>1,055</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            On the twentieth, with 480 logged against variable categories and every bill still
+            unpaid, the free figure is 575. When the rent is finally logged, the spent side rises by
+            1,200 and the rent reservation falls by 1,200, so the free figure does not move. That is
+            the property worth checking in any tracker: paying a reserved bill changes the shape of
+            the month, not the amount available to spend.
+          </p>
+
+          <h2 id="weekly-yearly">The two cadences that break the arithmetic</h2>
+          <p>
+            Monthly commitments behave exactly as expected. Weekly and yearly ones are where budgets
+            drift, because a month is not a whole number of weeks and an annual bill does not belong
+            to any one month by nature.
+          </p>
+          <p>
+            A weekly commitment is reserved per week, not multiplied by four. A month can contain
+            four or five Mondays, so a weekly amount of 100 reserves 400 in one month and 500 in
+            another. Multiplying by four understates every five-week month; multiplying by 4.33 is
+            a fair annual average but wrong for any single month you are actually living in.
+          </p>
+          <p>
+            An annual commitment is reserved in full in the month it falls. A 600 insurance bill
+            does not reserve 50 every month; it reserves 600 in March and nothing in the other
+            eleven months. That is honest about cash flow, and it also means one month can look over
+            budget while the year is perfectly fine. Treat that month as planned, not as a failure.
+          </p>
+
+          <h2 id="routine">Make it a five-minute end-of-month routine</h2>
+          <p>
+            The reserve is only as good as its upkeep. Once a month, on the last day or the first,
+            do four things:
+          </p>
+          <ol>
+            <li>Set next month's budget amount.</li>
+            <li>Check that every recurring bill still has the right amount and day.</li>
+            <li>Remove the recurrence from anything cancelled, and add anything new.</li>
+            <li>Look at the free figure and decide, in advance, what it is for.</li>
+          </ol>
+          <p>
+            That last step is where the method pays. A free figure with no purpose becomes spending
+            by default. Naming it — 300 to the emergency fund, 150 for the trip, the rest ordinary
+            life — turns a residual into a decision.
+          </p>
+
+          <div class="shots">
+            <figure>
+              <picture>
+                <source srcset="/screenshot/spendwise-dashboard.webp" type="image/webp" />
+                <img
+                  src="/screenshot/spendwise-dashboard.png"
+                  alt="The Spendwise dashboard for November 2026 showing $385.55 spent this month against a $2,400.00 budget marked On track, income of $2,400.00 and a net balance of $2,014.45, with the Flat 4B and Voyage en France groups and a where-it-went breakdown."
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                />
+              </picture>
+              <figcaption>
+                The budget bar counts the month's spending and its recurring reservation in one
+                figure.
+              </figcaption>
+            </figure>
+            <figure>
+              <picture>
+                <source srcset="/screenshot/spendwise-money-hub.webp" type="image/webp" />
+                <img
+                  src="/screenshot/spendwise-money-hub.png"
+                  alt="The Spendwise More hub showing the monthly budget at 17% used, 27 built-in categories, People, one recurring schedule, and Reports and Notes under Insights."
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                />
+              </picture>
+              <figcaption>
+                The monthly budget and the recurring schedules live one tap apart, which is what
+                keeps the reserve current.
+              </figcaption>
+            </figure>
+          </div>
+
+          <h2 id="how-spendwise-does-it">How Spendwise reserves it for you</h2>
+          <p>
+            Spendwise has one monthly budget and a recurring flag on any category. Turn recurrence
+            on, choose monthly, weekly or yearly, set the day or weekday and the planned amount,
+            and the category starts reserving that amount against the current month. A local
+            reminder fires on the schedule so the bill is not forgotten, and the dashboard's
+            <strong>To log</strong> strip lists what is still outstanding, overdue first.
+          </p>
+          <p>
+            The budget card reports what is left as budget minus spent minus reserved, and the
+            progress bar includes the reservation in its percentage. When the bill is finally
+            logged, the reservation shrinks and the spent total grows by the same amount, so the
+            remaining figure holds steady. Dismissing an occurrence releases its reservation for
+            that occurrence only.
+          </p>
+          <p>
+            Two limits are worth stating plainly. Spendwise does not connect to a bank, so a bill
+            has to be entered once rather than detected. And a group budget never reserves anything:
+            recurrence is an app-level feature, and group categories do not recur. Keep commitments
+            in the app-level budget even if the money is shared.
+          </p>
+          <p>
+            The app is free on Android, works offline, has no account and no tracking ID. It shows
+            one non-personalised ad, and the analytics it sends can be switched off in Settings.
+            The ledger stays on the phone; a backup file is the only copy you can move. If you want
+            to check the shape of a month before committing, the
+            <a href="/50-30-20-budget-calculator">50/30/20 calculator</a> and the
+            <a href="/expense-tracker-vs-spreadsheet">spreadsheet comparison</a> cover the two
+            neighbouring questions.
+          </p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <h3 id="faq-savings">Is reserving a monthly budget the same as saving money?</h3>
+          <p>
+            No. A reservation is a planning number, not a transfer. The money stays where it is;
+            the budget simply stops treating it as free. Moving money to a savings account is a
+            separate action with a separate balance.
+          </p>
+          <h3 id="faq-variable">How do I reserve for a bill that changes every month?</h3>
+          <p>
+            Reserve a realistic high estimate. If the bill lands lower, the difference returns to
+            the free figure when the expense is logged. If it lands higher, the overrun is visible
+            immediately instead of arriving as a surprise.
+          </p>
+          <h3 id="faq-annual">Should an annual bill be divided by twelve?</h3>
+          <p>
+            For your own sinking fund, yes. Inside Spendwise's recurring reservation, the whole
+            annual amount is reserved in the month the bill falls. If that would break the month,
+            divide by twelve yourself and reserve the smaller amount in a separate category every
+            month, then log the real bill when it arrives.
+          </p>
+          <h3 id="faq-move">Does Spendwise move the reserved money?</h3>
+          <p>
+            No. It is an offline tracker, not a bank. The reservation appears as a segment of the
+            budget bar and in the remaining figure; nothing is transferred and no bank connection is
+            involved.
+          </p>
+          <h3 id="faq-group">Why does a group budget show nothing reserved?</h3>
+          <p>
+            Reservation is app-level by design: group categories never recur, so a group budget
+            reports zero reserved. Keep recurring commitments in the app-level budget and use groups
+            for shared spending.
+          </p>
+
+          <nav class="related" aria-label="More guides">
+            <h2>More guides</h2>
+            <ul>
+              <li><a href="/subscription-cost-calculator">Subscription cost calculator</a></li>
+              <li><a href="/50-30-20-budget-calculator">50/30/20 budget calculator</a></li>
+              <li><a href="/expense-tracker-vs-spreadsheet">Spendwise vs spreadsheet</a></li>
+              <li><a href="/offline-expense-tracker">Offline expense tracker</a></li>
+              <li><a href="/blog/why-local-first">Why local-first</a></li>
+            </ul>
+          </nav>
+        </article>
+      </div>
+
+      <section class="cta">
+        <div class="wrap">
+          <h2>Reserve the bills, then spend what is left</h2>
+          <p>
+            Free, offline, no account. Set the monthly budget once, mark the commitments, and let
+            the dashboard hold the reservation.
+          </p>
+          <div class="cta__actions">
+            <a
+              class="btn btn--primary"
+              href="https://play.google.com/store/apps/details?id=com.gripxtech.spendwise&amp;hl=en_US&amp;referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dblog_reserve_monthly_budget"
+              rel="noopener"
+              >Get it on Google Play</a
+            >
+            <a class="btn btn--ghost" href="/offline-expense-tracker">How offline works</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <a class="brand" href="/">
+              <img src="/assets/logo.svg" alt="" width="32" height="32" />
+              Spendwise
+            </a>
+            <p>
+              A private, offline-first expense tracker for Android. Your ledger belongs on your
+              phone.
+            </p>
+            <a
+              class="site-footer__badge"
+              href="https://launchnest.io/p/spendwise"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://launchnest.io/badge/spendwise.svg?variant=featured&amp;theme=light"
+                alt="Spendwise on LaunchNest"
+                width="220"
+                height="56"
+              />
+            </a>
+            <a
+              class="site-footer__badge"
+              href="https://www.sideprojectors.com/project/109344/spendwise"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="/assets/sideprojectors-badge.png"
+                alt="As featured on SideProjectors"
+                width="200"
+                height="80"
+              />
+            </a>
+            <a
+              class="site-footer__badge"
+              href="https://www.saashub.com/spendwise-download?utm_source=badge&amp;utm_campaign=badge&amp;utm_content=spendwise-download&amp;badge_variant=color&amp;badge_kind=approved"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1"
+                alt="Spendwise.download badge"
+                width="150"
+                height="50"
+              />
+            </a>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul>
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#gallery">Gallery</a></li>
+              <li><a href="/#privacy">Privacy</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="/terms">Terms &amp; conditions</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul>
+              <li><a href="/support">Help &amp; FAQ</a></li>
+              <li><a href="https://www.youtube.com/@getspendwise" rel="me">YouTube</a></li>
+              <li><a href="https://www.linkedin.com/company/spendwise-expense-tracker/" rel="me">LinkedIn</a></li>
+              <li><a href="https://dev.to/getspendwise" rel="me">Dev.to</a></li>
+              <li><a href="mailto:support@spendwise.download">support@spendwise.download</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bar">
+          <span>&copy; 2026 Spendwise. All rights reserved.</span>
+          <span>Made for Android 10 and above.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
