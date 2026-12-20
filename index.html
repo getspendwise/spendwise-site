@@ -1268,9 +1268,10 @@
       }
     </script>
     <!--
-      The tour is click-to-load on purpose. An iframe on load would add the site's only third-party
-      request and break the single-origin promise in site/README.md; this creates the player from
-      youtube-nocookie.com only after a user gesture, so the default page load is unchanged.
+      The tour is click-to-load on purpose. An iframe on load would add another third-party request
+      on every page view; the footer already hotlinks two badge images. This creates the player
+      from youtube-nocookie.com only after a user gesture, so the default page view does not
+      request that origin.
     -->
     <script>
       const tour = document.querySelector('.tour[data-video]');
